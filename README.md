@@ -8,7 +8,6 @@ deploys as-is with nothing else to fetch.
 
 ## Files
 - `index.html` landing page, intro and project card grid
-- `roller.html` RollerMap project page, served at `/roller`
 - `minesweeper.html` playable Minesweeper, served at `/minesweeper`
 - `sudoku.html` playable Sudoku, served at `/sudoku`
 - `riichi/` Riichi mahjong trainer, served at `/riichi`
@@ -16,8 +15,8 @@ deploys as-is with nothing else to fetch.
 - `style.css` all styling, shared by every page
 - `theme.js` site-wide theme picker, injected into every page
 
-Cloudflare Pages serves `roller.html` at the clean URL `/roller`, same for
-`minesweeper.html` at `/minesweeper` and `sudoku.html` at `/sudoku`. Adding a
+Cloudflare Pages serves `minesweeper.html` at the clean URL `/minesweeper`, same for
+`sudoku.html` at `/sudoku`. Adding a
 new project means adding a page, a card in `index.html`, and an entry in
 `sitemap.xml`.
 
