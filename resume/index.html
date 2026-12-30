@@ -116,19 +116,27 @@
   @media print {
     :root {
       --bg: #fff !important;
-      --fg: #172b3b !important;
-      --muted: #293943 !important;
-      --line: #b8c4cb !important;
+      --fg: #203a50 !important;
+      --muted: #304552 !important;
+      --line: #abc3d3 !important;
     }
-    body { background: #fff; color: var(--fg); font-size: 10pt; line-height: 1.3; }
+    body {
+      background: #fff;
+      color: var(--muted);
+      font-size: 10pt;
+      line-height: 1.3;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
     .wrap { max-width: none; margin: 0; padding: 0; }
     .topbar, .resume-actions, .resume-footer, .site-theme-btn, .site-theme-panel { display: none !important; }
     .resume-header { display: block; margin-bottom: 8pt; padding-bottom: 6pt; }
-    .page-title { font-size: 26pt; margin: 0; line-height: 1.1; }
+    .page-title { color: #214967; font-size: 26pt; margin: 0; line-height: 1.1; }
     .page-lede { max-width: none; font-size: 10pt; margin: 3pt 0; }
+    .resume-header .page-lede, .resume-contact a { color: #326b80; }
     .resume-contact { font-size: 9pt; }
     .resume-section { margin-top: 8pt; padding-top: 6pt; break-inside: avoid; }
-    .resume-section h2 { font-size: 9pt; margin: 0 0 4pt; }
+    .resume-section h2 { color: #285675; font-size: 9pt; margin: 0 0 4pt; }
     .resume-role { margin: 0 0 2pt; }
     .resume-section ul { margin: 2pt 0 5pt; padding-left: 14pt; }
     .resume-section li { margin: 1pt 0; }
