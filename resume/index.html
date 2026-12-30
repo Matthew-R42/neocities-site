@@ -111,6 +111,30 @@
     .resume-skills { grid-template-columns: 1fr; }
     .resume-footer { align-items: start; flex-direction: column; }
   }
+
+  @page { size: A4; margin: 13mm 16mm; }
+  @media print {
+    :root {
+      --bg: #fff !important;
+      --fg: #172b3b !important;
+      --muted: #293943 !important;
+      --line: #b8c4cb !important;
+    }
+    body { background: #fff; color: var(--fg); font-size: 10pt; line-height: 1.3; }
+    .wrap { max-width: none; margin: 0; padding: 0; }
+    .topbar, .resume-actions, .resume-footer, .site-theme-btn, .site-theme-panel { display: none !important; }
+    .resume-header { display: block; margin-bottom: 8pt; padding-bottom: 6pt; }
+    .page-title { font-size: 26pt; margin: 0; line-height: 1.1; }
+    .page-lede { max-width: none; font-size: 10pt; margin: 3pt 0; }
+    .resume-contact { font-size: 9pt; }
+    .resume-section { margin-top: 8pt; padding-top: 6pt; break-inside: avoid; }
+    .resume-section h2 { font-size: 9pt; margin: 0 0 4pt; }
+    .resume-role { margin: 0 0 2pt; }
+    .resume-section ul { margin: 2pt 0 5pt; padding-left: 14pt; }
+    .resume-section li { margin: 1pt 0; }
+    .resume-skills { gap: 3pt 10pt; }
+    .resume-skills dd { margin: 0; }
+  }
 </style>
 </head>
 <body>
@@ -132,7 +156,7 @@
         </p>
       </div>
       <div class="resume-actions">
-        <span class="resume-updated"><time datetime="2026-11-24">Last updated 24 November 2026</time></span>
+        <span class="resume-updated"><time datetime="2026-12-30">Last updated 30 December 2026</time></span>
         <a class="btn" href="/resume.pdf">Download PDF ↗</a>
       </div>
     </header>
@@ -151,10 +175,17 @@
       <h2>Leadership and group building</h2>
       <p class="resume-role"><strong>Founder and President, Effective Altruism UNSW</strong> <span>· 2026 to present</span></p>
       <ul>
-        <li>Rebuilt a dormant student group into an Arc-affiliated organisation with a five-person founding executive team and defined responsibilities.</li>
+        <li>Established an Arc-affiliated student organisation with a five-person founding executive team and defined responsibilities.</li>
         <li>Coordinated 30+ conversations with prospective organisers, former organisers, university groups and AI-safety community members to reconstruct institutional knowledge and shape group strategy.</li>
         <li>Planned Term 1 2027 AI-safety reading groups and an introductory fellowship, while developing relationships with Australian and international university groups.</li>
       </ul>
+    </section>
+
+    <section class="resume-section">
+      <h2>AI safety programmes</h2>
+      <p class="resume-role"><strong>Centre for Effective Altruism, Organizer Support Program</strong> <span>· Spring 2027, accepted participant</span></p>
+      <p class="resume-role"><strong>Kairos Pathfinder Fellowship</strong> <span>· Spring 2027, accepted participant, kickoff attended</span></p>
+      <p class="resume-role"><strong>Kairos Global Challenges Project</strong> <span>· Bay Area workshop, January 2027, accepted participant</span></p>
     </section>
 
     <section class="resume-section">
